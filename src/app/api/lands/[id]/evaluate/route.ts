@@ -4,7 +4,10 @@ import { normalizeParameterName } from '@/utils/suitability';
 
 // Initialize Supabase Client
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || '';
-const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || '';
+const supabaseAnonKey =
+  process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY ||
+  process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ||
+  '';
 const supabase = createClient(supabaseUrl, supabaseAnonKey);
 
 const SUITABILITY_RANKS: Record<string, number> = { S1: 4, S2: 3, S3: 2, N: 1 };
