@@ -52,12 +52,23 @@ Aplikasi ini dibangun menggunakan arsitektur modern untuk memastikan performa ya
 
 ---
 
+## 📁 Struktur Proyek (3 Layer Terpisah)
+
+Proyek ini diorganisasikan menjadi 3 folder utama di bawah root `Tim-Rudal/`:
+
+- `frontend/` — Aplikasi **Next.js 16 (App Router, TypeScript, Tailwind CSS, Leaflet)** untuk UI, autentikasi SSR, peta poligon, dashboard monitoring, kalender tanam, dan PWA.
+- `backend/` — Server **Python FastAPI** (`backend/app/`) untuk endpoint geospasial (Open-Meteo, ISRIC SoilGrids), evaluasi lahan, insight iklim 30 tahun, serta integrasi **Supabase** (`backend/supabase/` migrasi SQL & Edge Functions) dan seeder (`backend/scripts/`).
+- `model/` — Workspace **Machine Learning & Data Science** (`model/baseline/` logika FAO/GAEZ, `model/src/` ekstraksi fitur, template training, & adapter inferensi, `model/data/`, `model/notebooks/`, dan `model/artifacts/`).
+
+---
+
 ## ⚙️ Instalasi & Menjalankan Aplikasi Lokal
 
 Ikuti langkah-langkah berikut untuk menjalankan proyek ini di komputer Anda (Localhost).
 
 ### Prasyarat
 - Node.js (Versi 18 atau lebih baru)
+- Python (Versi 3.10 atau lebih baru)
 - Akun [Supabase](https://supabase.com/) (untuk *environment variables*)
 
 ### Langkah-langkah
@@ -68,29 +79,31 @@ Ikuti langkah-langkah berikut untuk menjalankan proyek ini di komputer Anda (Loc
    cd Tim-Rudal
    ```
 
-2. **Install Dependencies**
+2. **Install Dependencies Frontend & Python Backend/Model**
    ```bash
-   npm install
-   # atau menggunakan yarn
-   yarn install
+   cd frontend && npm install && cd ..
+   pip install -r backend/requirements.txt -r model/requirements.txt
    ```
 
 3. **Konfigurasi Environment Variables**
-   Buat file `.env.local` di root folder aplikasi Anda dan masukkan kredensial Supabase Anda:
+   Buat file `frontend/.env.local` (atau salin dari `.env.example`) dan masukkan kredensial Supabase Anda:
    ```env
    NEXT_PUBLIC_SUPABASE_URL=https://[PROJECT-ID].supabase.co
    NEXT_PUBLIC_SUPABASE_ANON_KEY=[KUNCI-ANON-ANDA]
    ```
 
-4. **Jalankan Development Server**
+4. **Jalankan Development Server (Frontend + Backend)**
    ```bash
+   # Menjalankan Next.js (port 3000) dan FastAPI (port 8000) bersamaan:
    npm run dev
-   # atau menggunakan yarn
-   yarn dev
+
+   # Atau jalankan terpisah:
+   npm run dev:backend
+   npm run dev:frontend
    ```
 
 5. **Buka Aplikasi**
-   Buka browser Anda dan kunjungi [http://localhost:3000](http://localhost:3000).
+   Buka browser Anda dan kunjungi [http://localhost:3000](http://localhost:3000) (API docs backend tersedia di `http://localhost:8000/docs`).
 
 ---
 

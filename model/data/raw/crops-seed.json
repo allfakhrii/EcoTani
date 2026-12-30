@@ -1,0 +1,6768 @@
+[
+  {
+    "komoditas": "Padi sawah irigasi",
+    "nama_latin": "Oryza sativa",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 24,
+          "max": 29
+        },
+        "S2": [
+          {
+            "min": 22,
+            "max": 24
+          },
+          {
+            "min": 29,
+            "max": 32
+          }
+        ],
+        "S3": [
+          {
+            "min": 18,
+            "max": 22
+          },
+          {
+            "min": 32,
+            "max": 35
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 18
+          },
+          {
+            "operator": ">",
+            "value": 35
+          }
+        ]
+      },
+      "ketinggian": null,
+      "curah_hujan": null,
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "agak terhambat",
+          "sedang"
+        ],
+        "S2": [
+          "terhambat",
+          "baik",
+          "sedang"
+        ],
+        "S3": [
+          "sangat terhambat",
+          "agak cepat"
+        ],
+        "N": [
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "halus",
+          "agak halus"
+        ],
+        "S2": [
+          "sedang",
+          "agak halus"
+        ],
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5.5,
+          "max": 8.2
+        },
+        "S2": [
+          {
+            "min": 4.5,
+            "max": 5.5
+          },
+          {
+            "min": 8.2,
+            "max": 8.5
+          }
+        ],
+        "S3": [
+          {
+            "operator": "<",
+            "value": 4.5
+          },
+          {
+            "operator": ">",
+            "value": 8.5
+          }
+        ],
+        "N": null
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 3
+        },
+        "S2": {
+          "min": 3,
+          "max": 5
+        },
+        "S3": {
+          "min": 5,
+          "max": 8
+        },
+        "N": {
+          "operator": ">",
+          "value": 8
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Padi sawah tadah hujan",
+    "nama_latin": "Oryza sativa",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 24,
+          "max": 29
+        },
+        "S2": [
+          {
+            "min": 22,
+            "max": 24
+          },
+          {
+            "min": 29,
+            "max": 32
+          }
+        ],
+        "S3": [
+          {
+            "min": 18,
+            "max": 22
+          },
+          {
+            "min": 32,
+            "max": 35
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 18
+          },
+          {
+            "operator": ">",
+            "value": 35
+          }
+        ]
+      },
+      "ketinggian": null,
+      "curah_hujan": null,
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "terhambat",
+          "agak terhambat"
+        ],
+        "S2": [
+          "agak cepat",
+          "sedang",
+          "baik"
+        ],
+        "S3": [
+          "sangat terhambat"
+        ],
+        "N": [
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "halus",
+          "agak halus",
+          "sedang"
+        ],
+        "S2": [
+          "halus",
+          "agak halus",
+          "sedang"
+        ],
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5.5,
+          "max": 8.2
+        },
+        "S2": [
+          {
+            "min": 5,
+            "max": 5.5
+          },
+          {
+            "min": 8.2,
+            "max": 8.5
+          }
+        ],
+        "S3": [
+          {
+            "operator": "<",
+            "value": 5
+          },
+          {
+            "operator": ">",
+            "value": 8.5
+          }
+        ],
+        "N": null
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 3
+        },
+        "S2": {
+          "min": 3,
+          "max": 8
+        },
+        "S3": {
+          "min": 8,
+          "max": 25
+        },
+        "N": {
+          "operator": ">",
+          "value": 25
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Padi gogo",
+    "nama_latin": "Oryza sativa",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 24,
+          "max": 29
+        },
+        "S2": [
+          {
+            "min": 22,
+            "max": 24
+          },
+          {
+            "min": 29,
+            "max": 32
+          }
+        ],
+        "S3": [
+          {
+            "min": 18,
+            "max": 22
+          },
+          {
+            "min": 32,
+            "max": 35
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 18
+          },
+          {
+            "operator": ">",
+            "value": 35
+          }
+        ]
+      },
+      "ketinggian": null,
+      "curah_hujan": null,
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik",
+          "sedang",
+          "agak cepat",
+          "agak terhambat"
+        ],
+        "S2": null,
+        "S3": [
+          "terhambat",
+          "sangat terhambat"
+        ],
+        "N": [
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "halus",
+          "agak halus",
+          "sedang"
+        ],
+        "S2": null,
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5.5,
+          "max": 7.5
+        },
+        "S2": [
+          {
+            "min": 5,
+            "max": 5.5
+          },
+          {
+            "min": 7.5,
+            "max": 7.9
+          }
+        ],
+        "S3": [
+          {
+            "operator": "<",
+            "value": 5
+          },
+          {
+            "operator": ">",
+            "value": 7.9
+          }
+        ],
+        "N": null
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": [
+          {
+            "min": 16,
+            "max": 30
+          },
+          {
+            "min": 16,
+            "max": 50
+          }
+        ],
+        "N": [
+          {
+            "operator": ">",
+            "value": 30
+          },
+          {
+            "operator": ">",
+            "value": 50
+          }
+        ]
+      }
+    }
+  },
+  {
+    "komoditas": "Jagung",
+    "nama_latin": "Zea mays",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 20,
+          "max": 26
+        },
+        "S2": {
+          "min": 26,
+          "max": 30
+        },
+        "S3": [
+          {
+            "min": 16,
+            "max": 20
+          },
+          {
+            "min": 30,
+            "max": 32
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 16
+          },
+          {
+            "operator": ">",
+            "value": 32
+          }
+        ]
+      },
+      "ketinggian": null,
+      "curah_hujan": {
+        "nama": "Curah Hujan Tahunan (mm)",
+        "S1": {
+          "min": 500,
+          "max": 1200
+        },
+        "S2": [
+          {
+            "min": 1200,
+            "max": 1600
+          },
+          {
+            "min": 400,
+            "max": 500
+          }
+        ],
+        "S3": [
+          {
+            "operator": ">",
+            "value": 1600
+          },
+          {
+            "min": 300,
+            "max": 400
+          }
+        ],
+        "N": {
+          "operator": "<",
+          "value": 300
+        }
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik",
+          "agak terhambat"
+        ],
+        "S2": [
+          "agak cepat",
+          "sedang"
+        ],
+        "S3": [
+          "terhambat"
+        ],
+        "N": [
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "halus",
+          "agak halus",
+          "sedang"
+        ],
+        "S2": null,
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5.8,
+          "max": 7.8
+        },
+        "S2": [
+          {
+            "min": 5.5,
+            "max": 5.8
+          },
+          {
+            "min": 7.8,
+            "max": 8.2
+          }
+        ],
+        "S3": [
+          {
+            "operator": "<",
+            "value": 5.5
+          },
+          {
+            "operator": ">",
+            "value": 8.2
+          }
+        ],
+        "N": null
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Gandum",
+    "nama_latin": "Triticum aestivum",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 12,
+          "max": 23
+        },
+        "S2": [
+          {
+            "min": 10,
+            "max": 12
+          },
+          {
+            "min": 23,
+            "max": 25
+          }
+        ],
+        "S3": null,
+        "N": [
+          {
+            "operator": "<",
+            "value": 10
+          },
+          {
+            "operator": ">",
+            "value": 25
+          }
+        ]
+      },
+      "ketinggian": {
+        "nama": "Ketinggian Tempat dpl (m)",
+        "S1": {
+          "operator": "<",
+          "value": 1200
+        },
+        "S2": {
+          "min": 1200,
+          "max": 1500
+        },
+        "S3": {
+          "min": 1500,
+          "max": 2000
+        },
+        "N": {
+          "operator": ">",
+          "value": 2000
+        }
+      },
+      "curah_hujan": {
+        "nama": "Curah Hujan (mm)",
+        "S1": {
+          "min": 350,
+          "max": 1250
+        },
+        "S2": [
+          {
+            "min": 250,
+            "max": 350
+          },
+          {
+            "min": 1250,
+            "max": 1500
+          }
+        ],
+        "S3": [
+          {
+            "min": 200,
+            "max": 250
+          },
+          {
+            "min": 1500,
+            "max": 1750
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 200
+          },
+          {
+            "operator": ">",
+            "value": 1750
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik",
+          "agak terhambat"
+        ],
+        "S2": [
+          "agak cepat",
+          "sedang"
+        ],
+        "S3": [
+          "terhambat"
+        ],
+        "N": [
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "halus",
+          "agak halus",
+          "sedang"
+        ],
+        "S2": null,
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 6,
+          "max": 8.2
+        },
+        "S2": [
+          {
+            "min": 5.6,
+            "max": 6
+          },
+          {
+            "min": 8.2,
+            "max": 8.5
+          }
+        ],
+        "S3": [
+          {
+            "operator": "<",
+            "value": 5.6
+          },
+          {
+            "operator": ">",
+            "value": 8.5
+          }
+        ],
+        "N": null
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Ubi kayu",
+    "nama_latin": "Manihot esculenta",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 22,
+          "max": 28
+        },
+        "S2": {
+          "min": 28,
+          "max": 30
+        },
+        "S3": [
+          {
+            "min": 18,
+            "max": 20
+          },
+          {
+            "min": 30,
+            "max": 35
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 18
+          },
+          {
+            "operator": ">",
+            "value": 35
+          }
+        ]
+      },
+      "ketinggian": null,
+      "curah_hujan": {
+        "nama": "Curah Hujan Tahunan (mm)",
+        "S1": {
+          "min": 1000,
+          "max": 2000
+        },
+        "S2": [
+          {
+            "min": 600,
+            "max": 1000
+          },
+          {
+            "min": 2000,
+            "max": 3000
+          }
+        ],
+        "S3": [
+          {
+            "min": 500,
+            "max": 600
+          },
+          {
+            "min": 3000,
+            "max": 5000
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 500
+          },
+          {
+            "operator": ">",
+            "value": 5000
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik",
+          "agak terhambat"
+        ],
+        "S2": [
+          "agak cepat",
+          "sedang"
+        ],
+        "S3": [
+          "terhambat"
+        ],
+        "N": [
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "agak halus",
+          "sedang"
+        ],
+        "S2": [
+          "halus",
+          "agak kasar"
+        ],
+        "S3": [
+          "sangat halus"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5.2,
+          "max": 7
+        },
+        "S2": [
+          {
+            "min": 4.8,
+            "max": 5.2
+          },
+          {
+            "min": 7,
+            "max": 7.6
+          }
+        ],
+        "S3": [
+          {
+            "operator": "<",
+            "value": 4.8
+          },
+          {
+            "operator": ">",
+            "value": 7.6
+          }
+        ],
+        "N": null
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Ubi jalar",
+    "nama_latin": "Ipomoea batatas",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 22,
+          "max": 25
+        },
+        "S2": [
+          {
+            "min": 25,
+            "max": 30
+          },
+          {
+            "min": 20,
+            "max": 22
+          }
+        ],
+        "S3": [
+          {
+            "min": 30,
+            "max": 35
+          },
+          {
+            "min": 18,
+            "max": 20
+          }
+        ],
+        "N": [
+          {
+            "operator": ">",
+            "value": 35
+          },
+          {
+            "operator": "<",
+            "value": 18
+          }
+        ]
+      },
+      "ketinggian": null,
+      "curah_hujan": {
+        "nama": "Curah Hujan (mm)",
+        "S1": {
+          "min": 800,
+          "max": 1500
+        },
+        "S2": [
+          {
+            "min": 600,
+            "max": 800
+          },
+          {
+            "min": 1500,
+            "max": 2500
+          }
+        ],
+        "S3": [
+          {
+            "min": 400,
+            "max": 600
+          },
+          {
+            "min": 2500,
+            "max": 4000
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 400
+          },
+          {
+            "operator": ">",
+            "value": 4000
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik",
+          "agak terhambat"
+        ],
+        "S2": [
+          "agak cepat",
+          "sedang"
+        ],
+        "S3": [
+          "terhambat"
+        ],
+        "N": [
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "agak halus",
+          "sedang"
+        ],
+        "S2": [
+          "halus",
+          "agak kasar"
+        ],
+        "S3": null,
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5.2,
+          "max": 8.2
+        },
+        "S2": [
+          {
+            "min": 4.8,
+            "max": 5.2
+          },
+          {
+            "min": 8.2,
+            "max": 8.4
+          }
+        ],
+        "S3": [
+          {
+            "operator": "<",
+            "value": 4.8
+          },
+          {
+            "operator": ">",
+            "value": 8.4
+          }
+        ],
+        "N": null
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 5,
+          "max": 18
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Kedelai",
+    "nama_latin": "Glycine maximum",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 23,
+          "max": 25
+        },
+        "S2": [
+          {
+            "min": 20,
+            "max": 23
+          },
+          {
+            "min": 25,
+            "max": 28
+          }
+        ],
+        "S3": [
+          {
+            "min": 18,
+            "max": 20
+          },
+          {
+            "min": 28,
+            "max": 32
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 18
+          },
+          {
+            "operator": ">",
+            "value": 32
+          }
+        ]
+      },
+      "ketinggian": null,
+      "curah_hujan": {
+        "nama": "Curah hujan (mm) pada masa pertumbuhan",
+        "S1": {
+          "min": 350,
+          "max": 1100
+        },
+        "S2": [
+          {
+            "min": 250,
+            "max": 350
+          },
+          {
+            "min": 1100,
+            "max": 1600
+          }
+        ],
+        "S3": [
+          {
+            "min": 18,
+            "max": 250
+          },
+          {
+            "min": 1600,
+            "max": 1900
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 180
+          },
+          {
+            "operator": ">",
+            "value": 1900
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik",
+          "agak terhambat"
+        ],
+        "S2": [
+          "agak cepat",
+          "sedang"
+        ],
+        "S3": [
+          "terhambat"
+        ],
+        "N": [
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "halus",
+          "agak halus",
+          "sedang"
+        ],
+        "S2": null,
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5.5,
+          "max": 7.5
+        },
+        "S2": [
+          {
+            "min": 5,
+            "max": 5.5
+          },
+          {
+            "min": 7.5,
+            "max": 7.8
+          }
+        ],
+        "S3": [
+          {
+            "operator": "<",
+            "value": 5
+          },
+          {
+            "operator": ">",
+            "value": 7.8
+          }
+        ],
+        "N": null
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Kacang tanah",
+    "nama_latin": "Arachis hypogea",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 25,
+          "max": 27
+        },
+        "S2": [
+          {
+            "min": 20,
+            "max": 25
+          },
+          {
+            "min": 27,
+            "max": 30
+          }
+        ],
+        "S3": [
+          {
+            "min": 18,
+            "max": 20
+          },
+          {
+            "min": 30,
+            "max": 34
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 18
+          },
+          {
+            "operator": ">",
+            "value": 34
+          }
+        ]
+      },
+      "ketinggian": null,
+      "curah_hujan": {
+        "nama": "Curah hujan (mm) pada masa pertumbuhan",
+        "S1": {
+          "min": 400,
+          "max": 1100
+        },
+        "S2": [
+          {
+            "min": 1100,
+            "max": 1600
+          },
+          {
+            "min": 300,
+            "max": 400
+          }
+        ],
+        "S3": [
+          {
+            "min": 1600,
+            "max": 1900
+          },
+          {
+            "min": 200,
+            "max": 300
+          }
+        ],
+        "N": [
+          {
+            "operator": ">",
+            "value": 1900
+          },
+          {
+            "operator": "<",
+            "value": 200
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik",
+          "agak terhambat"
+        ],
+        "S2": [
+          "agak cepat",
+          "sedang"
+        ],
+        "S3": [
+          "terhambat"
+        ],
+        "N": [
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "halus",
+          "agak halus",
+          "sedang"
+        ],
+        "S2": null,
+        "S3": [
+          "sangat halus",
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 6,
+          "max": 7
+        },
+        "S2": [
+          {
+            "min": 5,
+            "max": 6
+          },
+          {
+            "min": 7,
+            "max": 7.5
+          }
+        ],
+        "S3": [
+          {
+            "operator": "<",
+            "value": 5
+          },
+          {
+            "operator": ">",
+            "value": 7.5
+          }
+        ],
+        "N": null
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Kacang hijau",
+    "nama_latin": "Phaseolus radiatus LINN",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 12,
+          "max": 24
+        },
+        "S2": [
+          {
+            "min": 24,
+            "max": 27
+          },
+          {
+            "min": 10,
+            "max": 12
+          }
+        ],
+        "S3": [
+          {
+            "min": 27,
+            "max": 30
+          },
+          {
+            "min": 8,
+            "max": 10
+          }
+        ],
+        "N": [
+          {
+            "operator": ">",
+            "value": 30
+          },
+          {
+            "operator": "<",
+            "value": 8
+          }
+        ]
+      },
+      "ketinggian": null,
+      "curah_hujan": {
+        "nama": "Curah hujan (mm)",
+        "S1": {
+          "min": 350,
+          "max": 600
+        },
+        "S2": [
+          {
+            "min": 600,
+            "max": 1000
+          },
+          {
+            "min": 300,
+            "max": 350
+          }
+        ],
+        "S3": [
+          {
+            "operator": ">",
+            "value": 1000
+          },
+          {
+            "min": 230,
+            "max": 500
+          }
+        ],
+        "N": {
+          "operator": "<",
+          "value": 250
+        }
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik",
+          "agak terhambat"
+        ],
+        "S2": [
+          "agak cepat",
+          "sedang"
+        ],
+        "S3": [
+          "terhambat"
+        ],
+        "N": [
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "halus",
+          "agak halus",
+          "sedang"
+        ],
+        "S2": null,
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5.6,
+          "max": 7.6
+        },
+        "S2": [
+          {
+            "min": 5.4,
+            "max": 5.6
+          },
+          {
+            "min": 7.6,
+            "max": 8
+          }
+        ],
+        "S3": [
+          {
+            "operator": "<",
+            "value": 5.4
+          },
+          {
+            "operator": ">",
+            "value": 8
+          }
+        ],
+        "N": null
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Kelapa sawit",
+    "nama_latin": "Elaeis guineensis",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 20,
+          "max": 35
+        },
+        "S2": [
+          {
+            "min": 15,
+            "max": 20
+          },
+          {
+            "min": 35,
+            "max": 37
+          }
+        ],
+        "S3": [
+          {
+            "min": 12,
+            "max": 15
+          },
+          {
+            "min": 37,
+            "max": 38
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 12
+          },
+          {
+            "operator": ">",
+            "value": 38
+          }
+        ]
+      },
+      "ketinggian": {
+        "nama": "Ketinggian Tempat (m dpl)",
+        "S1": {
+          "operator": "<",
+          "value": 500
+        },
+        "S2": {
+          "min": 500,
+          "max": 800
+        },
+        "S3": {
+          "min": 800,
+          "max": 1300
+        },
+        "N": {
+          "operator": ">",
+          "value": 1300
+        }
+      },
+      "curah_hujan": {
+        "nama": "Curah Hujan Tahunan (mm)",
+        "S1": {
+          "min": 1500,
+          "max": 3000
+        },
+        "S2": [
+          {
+            "min": 1200,
+            "max": 1500
+          },
+          {
+            "min": 3000,
+            "max": 5000
+          }
+        ],
+        "S3": [
+          {
+            "min": 1000,
+            "max": 1200
+          },
+          {
+            "min": 5000,
+            "max": 8000
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 1000
+          },
+          {
+            "operator": ">",
+            "value": 8000
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik"
+        ],
+        "S2": [
+          "sedang"
+        ],
+        "S3": [
+          "agak terhambat"
+        ],
+        "N": [
+          "terhambat",
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "halus",
+          "sedang"
+        ],
+        "S2": [
+          "agak halus"
+        ],
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 4.5,
+          "max": 6
+        },
+        "S2": [
+          {
+            "min": 4,
+            "max": 4.5
+          },
+          {
+            "min": 6,
+            "max": 7
+          }
+        ],
+        "S3": [
+          {
+            "min": 3.2,
+            "max": 4
+          },
+          {
+            "min": 7,
+            "max": 8
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 3.2
+          },
+          {
+            "operator": ">",
+            "value": 8
+          }
+        ]
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Kopi Arabika",
+    "nama_latin": "Coffea arabica",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 14,
+          "max": 28
+        },
+        "S2": [
+          {
+            "min": 12,
+            "max": 14
+          },
+          {
+            "min": 28,
+            "max": 31
+          }
+        ],
+        "S3": [
+          {
+            "min": 10,
+            "max": 12
+          },
+          {
+            "min": 31,
+            "max": 34
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 10
+          },
+          {
+            "operator": ">",
+            "value": 34
+          }
+        ]
+      },
+      "ketinggian": {
+        "nama": "Ketinggian Tempat (m dpl)",
+        "S1": {
+          "min": 1000,
+          "max": 2000
+        },
+        "S2": [
+          {
+            "min": 600,
+            "max": 1000
+          },
+          {
+            "min": 2000,
+            "max": 2400
+          }
+        ],
+        "S3": [
+          {
+            "min": 400,
+            "max": 600
+          },
+          {
+            "min": 2400,
+            "max": 2800
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 400
+          },
+          {
+            "operator": ">",
+            "value": 2800
+          }
+        ]
+      },
+      "curah_hujan": {
+        "nama": "Curah Hujan Tahunan (mm)",
+        "S1": {
+          "min": 1400,
+          "max": 2300
+        },
+        "S2": [
+          {
+            "min": 1000,
+            "max": 1400
+          },
+          {
+            "min": 2300,
+            "max": 3200
+          }
+        ],
+        "S3": [
+          {
+            "min": 750,
+            "max": 1000
+          },
+          {
+            "min": 3200,
+            "max": 4200
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 750
+          },
+          {
+            "operator": ">",
+            "value": 4200
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik"
+        ],
+        "S2": [
+          "sedang"
+        ],
+        "S3": [
+          "agak terhambat"
+        ],
+        "N": [
+          "terhambat",
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "sedang",
+          "halus"
+        ],
+        "S2": [
+          "agak halus"
+        ],
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5.5,
+          "max": 7
+        },
+        "S2": [
+          {
+            "min": 4.8,
+            "max": 5.5
+          },
+          {
+            "min": 7,
+            "max": 7.8
+          }
+        ],
+        "S3": [
+          {
+            "min": 4.3,
+            "max": 4.8
+          },
+          {
+            "min": 7.8,
+            "max": 8.4
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 4.3
+          },
+          {
+            "operator": ">",
+            "value": 8.4
+          }
+        ]
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Kopi Robusta",
+    "nama_latin": "Coffea canephora",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 20,
+          "max": 30
+        },
+        "S2": [
+          {
+            "min": 15,
+            "max": 20
+          },
+          {
+            "min": 30,
+            "max": 33
+          }
+        ],
+        "S3": [
+          {
+            "min": 12,
+            "max": 15
+          },
+          {
+            "min": 33,
+            "max": 36
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 12
+          },
+          {
+            "operator": ">",
+            "value": 36
+          }
+        ]
+      },
+      "ketinggian": {
+        "nama": "Ketinggian Tempat (m dpl)",
+        "S1": {
+          "min": 100,
+          "max": 800
+        },
+        "S2": {
+          "min": 800,
+          "max": 1100
+        },
+        "S3": {
+          "min": 1100,
+          "max": 1300
+        },
+        "N": {
+          "operator": ">",
+          "value": 1300
+        }
+      },
+      "curah_hujan": {
+        "nama": "Curah Hujan Tahunan (mm)",
+        "S1": {
+          "min": 1700,
+          "max": 3000
+        },
+        "S2": [
+          {
+            "min": 1200,
+            "max": 1700
+          },
+          {
+            "min": 3000,
+            "max": 3500
+          }
+        ],
+        "S3": [
+          {
+            "min": 900,
+            "max": 1200
+          },
+          {
+            "min": 3500,
+            "max": 4000
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 900
+          },
+          {
+            "operator": ">",
+            "value": 4000
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik"
+        ],
+        "S2": [
+          "sedang"
+        ],
+        "S3": [
+          "agak terhambat"
+        ],
+        "N": [
+          "terhambat",
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "sedang",
+          "halus"
+        ],
+        "S2": [
+          "agak halus"
+        ],
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5,
+          "max": 6.3
+        },
+        "S2": [
+          {
+            "min": 4.5,
+            "max": 5
+          },
+          {
+            "min": 6.3,
+            "max": 7.2
+          }
+        ],
+        "S3": [
+          {
+            "min": 4,
+            "max": 4.5
+          },
+          {
+            "min": 7.2,
+            "max": 8
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 4
+          },
+          {
+            "operator": ">",
+            "value": 8
+          }
+        ]
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Teh",
+    "nama_latin": "Camellia sinensis",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 20,
+          "max": 30
+        },
+        "S2": [
+          {
+            "min": 14,
+            "max": 20
+          },
+          {
+            "min": 30,
+            "max": 33
+          }
+        ],
+        "S3": [
+          {
+            "min": 8,
+            "max": 14
+          },
+          {
+            "min": 33,
+            "max": 35
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 8
+          },
+          {
+            "operator": ">",
+            "value": 35
+          }
+        ]
+      },
+      "ketinggian": {
+        "nama": "Ketinggian Tempat (m dpl)",
+        "S1": {
+          "min": 800,
+          "max": 1800
+        },
+        "S2": [
+          {
+            "min": 400,
+            "max": 800
+          },
+          {
+            "min": 1800,
+            "max": 2000
+          }
+        ],
+        "S3": [
+          {
+            "min": 200,
+            "max": 400
+          },
+          {
+            "min": 2000,
+            "max": 2200
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 200
+          },
+          {
+            "operator": ">",
+            "value": 2200
+          }
+        ]
+      },
+      "curah_hujan": {
+        "nama": "Curah Hujan Tahunan (mm)",
+        "S1": {
+          "min": 1400,
+          "max": 2000
+        },
+        "S2": [
+          {
+            "min": 1200,
+            "max": 1400
+          },
+          {
+            "min": 2000,
+            "max": 3500
+          }
+        ],
+        "S3": [
+          {
+            "min": 1000,
+            "max": 1200
+          },
+          {
+            "min": 3500,
+            "max": 5000
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 1000
+          },
+          {
+            "operator": ">",
+            "value": 5000
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik"
+        ],
+        "S2": [
+          "sedang"
+        ],
+        "S3": [
+          "agak terhambat"
+        ],
+        "N": [
+          "terhambat",
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "halus",
+          "sedang"
+        ],
+        "S2": [
+          "agak halus"
+        ],
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 4.5,
+          "max": 5.5
+        },
+        "S2": [
+          {
+            "min": 4.2,
+            "max": 4.5
+          },
+          {
+            "min": 5.5,
+            "max": 5.8
+          }
+        ],
+        "S3": [
+          {
+            "min": 4,
+            "max": 4.2
+          },
+          {
+            "min": 5.8,
+            "max": 6
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 4
+          },
+          {
+            "operator": ">",
+            "value": 6
+          }
+        ]
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Tebu",
+    "nama_latin": "Saccharum officinarum",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 24,
+          "max": 37
+        },
+        "S2": [
+          {
+            "min": 18,
+            "max": 24
+          },
+          {
+            "min": 37,
+            "max": 39
+          }
+        ],
+        "S3": [
+          {
+            "min": 15,
+            "max": 18
+          },
+          {
+            "min": 39,
+            "max": 41
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 15
+          },
+          {
+            "operator": ">",
+            "value": 41
+          }
+        ]
+      },
+      "ketinggian": {
+        "nama": "Ketinggian Tempat (m dpl)",
+        "S1": {
+          "operator": "<",
+          "value": 800
+        },
+        "S2": {
+          "min": 800,
+          "max": 1200
+        },
+        "S3": {
+          "min": 1200,
+          "max": 1600
+        },
+        "N": {
+          "operator": ">",
+          "value": 1600
+        }
+      },
+      "curah_hujan": {
+        "nama": "Curah Hujan Tahunan (mm)",
+        "S1": {
+          "min": 1500,
+          "max": 2000
+        },
+        "S2": [
+          {
+            "min": 1200,
+            "max": 1500
+          },
+          {
+            "min": 2000,
+            "max": 3500
+          }
+        ],
+        "S3": [
+          {
+            "min": 1000,
+            "max": 1200
+          },
+          {
+            "min": 3500,
+            "max": 5000
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 1000
+          },
+          {
+            "operator": ">",
+            "value": 5000
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik"
+        ],
+        "S2": [
+          "sedang"
+        ],
+        "S3": [
+          "agak terhambat"
+        ],
+        "N": [
+          "terhambat",
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "sedang",
+          "halus"
+        ],
+        "S2": [
+          "agak halus"
+        ],
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5,
+          "max": 8
+        },
+        "S2": [
+          {
+            "min": 4.8,
+            "max": 5
+          },
+          {
+            "min": 8,
+            "max": 8.5
+          }
+        ],
+        "S3": [
+          {
+            "min": 4.5,
+            "max": 4.8
+          },
+          {
+            "min": 8.5,
+            "max": 9
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 4.5
+          },
+          {
+            "operator": ">",
+            "value": 9
+          }
+        ]
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Kubis",
+    "nama_latin": "Brassica oleracea L.",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 13,
+          "max": 24
+        },
+        "S2": [
+          {
+            "min": 24,
+            "max": 30
+          },
+          {
+            "min": 10,
+            "max": 13
+          }
+        ],
+        "S3": [
+          {
+            "min": 30,
+            "max": 35
+          },
+          {
+            "min": 5,
+            "max": 10
+          }
+        ],
+        "N": [
+          {
+            "operator": ">",
+            "value": 35
+          },
+          {
+            "operator": "<",
+            "value": 5
+          }
+        ]
+      },
+      "ketinggian": null,
+      "curah_hujan": {
+        "nama": "Curah Hujan (mm)",
+        "S1": {
+          "min": 350,
+          "max": 800
+        },
+        "S2": [
+          {
+            "min": 800,
+            "max": 1000
+          },
+          {
+            "min": 300,
+            "max": 350
+          }
+        ],
+        "S3": [
+          {
+            "operator": ">",
+            "value": 1000
+          },
+          {
+            "min": 230,
+            "max": 500
+          }
+        ],
+        "N": {
+          "operator": "<",
+          "value": 250
+        }
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik",
+          "agak terhambat"
+        ],
+        "S2": [
+          "agak cepat",
+          "sedang"
+        ],
+        "S3": [
+          "terhambat"
+        ],
+        "N": [
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "halus",
+          "agak halus",
+          "sedang"
+        ],
+        "S2": null,
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 6,
+          "max": 7.8
+        },
+        "S2": [
+          {
+            "min": 5.8,
+            "max": 6
+          },
+          {
+            "min": 7.8,
+            "max": 8
+          }
+        ],
+        "S3": [
+          {
+            "operator": "<",
+            "value": 5.8
+          },
+          {
+            "operator": ">",
+            "value": 8
+          }
+        ],
+        "N": null
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Buncis",
+    "nama_latin": "Phaseolus vulgaris",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 12,
+          "max": 24
+        },
+        "S2": [
+          {
+            "min": 24,
+            "max": 27
+          },
+          {
+            "min": 10,
+            "max": 12
+          }
+        ],
+        "S3": [
+          {
+            "min": 27,
+            "max": 30
+          },
+          {
+            "min": 8,
+            "max": 12
+          }
+        ],
+        "N": [
+          {
+            "operator": ">",
+            "value": 30
+          },
+          {
+            "operator": "<",
+            "value": 8
+          }
+        ]
+      },
+      "ketinggian": null,
+      "curah_hujan": {
+        "nama": "Curah hujan (mm) pada masa pertumbuhan",
+        "S1": {
+          "min": 350,
+          "max": 600
+        },
+        "S2": [
+          {
+            "min": 600,
+            "max": 1000
+          },
+          {
+            "min": 300,
+            "max": 350
+          }
+        ],
+        "S3": [
+          {
+            "operator": ">",
+            "value": 1000
+          },
+          {
+            "min": 230,
+            "max": 500
+          }
+        ],
+        "N": {
+          "operator": "<",
+          "value": 250
+        }
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik",
+          "agak terhambat"
+        ],
+        "S2": [
+          "agak cepat",
+          "sedang"
+        ],
+        "S3": [
+          "terhambat"
+        ],
+        "N": [
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "halus",
+          "agak halus",
+          "sedang"
+        ],
+        "S2": null,
+        "S3": [
+          "sangat halus",
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5.6,
+          "max": 7.6
+        },
+        "S2": [
+          {
+            "min": 5.4,
+            "max": 5.6
+          },
+          {
+            "min": 7.6,
+            "max": 8
+          }
+        ],
+        "S3": [
+          {
+            "operator": "<",
+            "value": 5.4
+          },
+          {
+            "operator": ">",
+            "value": 8
+          }
+        ],
+        "N": null
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Kacang panjang",
+    "nama_latin": "Vigna sinensis ENDL",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 12,
+          "max": 24
+        },
+        "S2": [
+          {
+            "min": 24,
+            "max": 27
+          },
+          {
+            "min": 10,
+            "max": 12
+          }
+        ],
+        "S3": [
+          {
+            "min": 27,
+            "max": 30
+          },
+          {
+            "min": 8,
+            "max": 10
+          }
+        ],
+        "N": [
+          {
+            "operator": ">",
+            "value": 30
+          },
+          {
+            "operator": "<",
+            "value": 8
+          }
+        ]
+      },
+      "ketinggian": null,
+      "curah_hujan": {
+        "nama": "Curah hujan (mm) pada masa pertumbuhan",
+        "S1": {
+          "min": 350,
+          "max": 600
+        },
+        "S2": [
+          {
+            "min": 600,
+            "max": 1000
+          },
+          {
+            "min": 300,
+            "max": 350
+          }
+        ],
+        "S3": [
+          {
+            "operator": ">",
+            "value": 1000
+          },
+          {
+            "min": 230,
+            "max": 500
+          }
+        ],
+        "N": {
+          "operator": "<",
+          "value": 250
+        }
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik",
+          "agak terhambat"
+        ],
+        "S2": [
+          "agak cepat",
+          "sedang"
+        ],
+        "S3": [
+          "terhambat"
+        ],
+        "N": [
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "halus",
+          "agak halus",
+          "sedang"
+        ],
+        "S2": null,
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5.6,
+          "max": 7.6
+        },
+        "S2": [
+          {
+            "min": 5.4,
+            "max": 5.6
+          },
+          {
+            "min": 7.6,
+            "max": 8
+          }
+        ],
+        "S3": [
+          {
+            "operator": "<",
+            "value": 5.4
+          },
+          {
+            "operator": ">",
+            "value": 8
+          }
+        ],
+        "N": null
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Kacang kapri",
+    "nama_latin": "Pisum sativum",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 14,
+          "max": 20
+        },
+        "S2": [
+          {
+            "min": 10,
+            "max": 14
+          },
+          {
+            "min": 20,
+            "max": 23
+          }
+        ],
+        "S3": [
+          {
+            "min": 8,
+            "max": 10
+          },
+          {
+            "min": 23,
+            "max": 25
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 8
+          },
+          {
+            "operator": ">",
+            "value": 25
+          }
+        ]
+      },
+      "ketinggian": null,
+      "curah_hujan": {
+        "nama": "Curah hujan (mm) pada masa pertumbuhan",
+        "S1": {
+          "min": 350,
+          "max": 600
+        },
+        "S2": [
+          {
+            "min": 300,
+            "max": 350
+          },
+          {
+            "min": 600,
+            "max": 800
+          }
+        ],
+        "S3": [
+          {
+            "min": 200,
+            "max": 300
+          },
+          {
+            "min": 800,
+            "max": 1000
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 200
+          },
+          {
+            "operator": ">",
+            "value": 1000
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik",
+          "agak terhambat"
+        ],
+        "S2": [
+          "agak cepat",
+          "sedang"
+        ],
+        "S3": [
+          "terhambat"
+        ],
+        "N": [
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "halus",
+          "agak halus",
+          "sedang"
+        ],
+        "S2": null,
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 6,
+          "max": 7.5
+        },
+        "S2": [
+          {
+            "min": 5.8,
+            "max": 6
+          },
+          {
+            "min": 7.5,
+            "max": 8
+          }
+        ],
+        "S3": [
+          {
+            "operator": "<",
+            "value": 5.8
+          },
+          {
+            "operator": ">",
+            "value": 8
+          }
+        ],
+        "N": null
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Bayam",
+    "nama_latin": "Amaranthus spe. div.",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 12,
+          "max": 24
+        },
+        "S2": [
+          {
+            "min": 24,
+            "max": 27
+          },
+          {
+            "min": 10,
+            "max": 12
+          }
+        ],
+        "S3": [
+          {
+            "min": 27,
+            "max": 30
+          },
+          {
+            "min": 10,
+            "max": 8
+          }
+        ],
+        "N": [
+          {
+            "operator": ">",
+            "value": 30
+          },
+          {
+            "operator": "<",
+            "value": 8
+          }
+        ]
+      },
+      "ketinggian": null,
+      "curah_hujan": {
+        "nama": "Curah Hujan (mm)",
+        "S1": {
+          "min": 350,
+          "max": 600
+        },
+        "S2": [
+          {
+            "min": 600,
+            "max": 1000
+          },
+          {
+            "min": 300,
+            "max": 350
+          }
+        ],
+        "S3": [
+          {
+            "operator": ">",
+            "value": 1000
+          },
+          {
+            "min": 230,
+            "max": 500
+          }
+        ],
+        "N": {
+          "operator": "<",
+          "value": 250
+        }
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik",
+          "agak terhambat"
+        ],
+        "S2": [
+          "agak cepat",
+          "sedang"
+        ],
+        "S3": [
+          "terhambat"
+        ],
+        "N": [
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "halus",
+          "agak halus",
+          "sedang"
+        ],
+        "S2": null,
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5.6,
+          "max": 7.6
+        },
+        "S2": [
+          {
+            "min": 5.4,
+            "max": 5.6
+          },
+          {
+            "min": 7.6,
+            "max": 8
+          }
+        ],
+        "S3": [
+          {
+            "operator": "<",
+            "value": 5.4
+          },
+          {
+            "operator": ">",
+            "value": 8
+          }
+        ],
+        "N": null
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Mentimun",
+    "nama_latin": "Cucumis sativus LINN",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 22,
+          "max": 30
+        },
+        "S2": [
+          {
+            "min": 30,
+            "max": 32
+          },
+          {
+            "min": 20,
+            "max": 22
+          }
+        ],
+        "S3": [
+          {
+            "min": 32,
+            "max": 35
+          },
+          {
+            "min": 18,
+            "max": 20
+          }
+        ],
+        "N": [
+          {
+            "operator": ">",
+            "value": 35
+          },
+          {
+            "operator": "<",
+            "value": 18
+          }
+        ]
+      },
+      "ketinggian": null,
+      "curah_hujan": {
+        "nama": "Curah Hujan (mm)",
+        "S1": {
+          "min": 400,
+          "max": 700
+        },
+        "S2": [
+          {
+            "min": 700,
+            "max": 1000
+          },
+          {
+            "min": 300,
+            "max": 400
+          }
+        ],
+        "S3": [
+          {
+            "operator": ">",
+            "value": 1000
+          },
+          {
+            "min": 230,
+            "max": 500
+          }
+        ],
+        "N": {
+          "operator": "<",
+          "value": 250
+        }
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik",
+          "agak terhambat"
+        ],
+        "S2": [
+          "agak cepat",
+          "sedang"
+        ],
+        "S3": [
+          "terhambat"
+        ],
+        "N": [
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "halus",
+          "agak halus",
+          "sedang"
+        ],
+        "S2": null,
+        "S3": [
+          "halus",
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5.8,
+          "max": 7.6
+        },
+        "S2": [
+          {
+            "min": 5.5,
+            "max": 5.8
+          },
+          {
+            "min": 7.6,
+            "max": 8
+          }
+        ],
+        "S3": [
+          {
+            "operator": "<",
+            "value": 5.5
+          },
+          {
+            "operator": ">",
+            "value": 8
+          }
+        ],
+        "N": null
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Sawi",
+    "nama_latin": "Brassica rugosa FRAIN",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 16,
+          "max": 22
+        },
+        "S2": [
+          {
+            "min": 22,
+            "max": 28
+          },
+          {
+            "min": 13,
+            "max": 16
+          }
+        ],
+        "S3": [
+          {
+            "min": 28,
+            "max": 35
+          },
+          {
+            "min": 4,
+            "max": 13
+          }
+        ],
+        "N": [
+          {
+            "operator": ">",
+            "value": 35
+          },
+          {
+            "operator": "<",
+            "value": 4
+          }
+        ]
+      },
+      "ketinggian": null,
+      "curah_hujan": {
+        "nama": "Curah hujan (mm) pada masa pertumbuhan",
+        "S1": {
+          "min": 250,
+          "max": 400
+        },
+        "S2": [
+          {
+            "min": 400,
+            "max": 600
+          },
+          {
+            "min": 200,
+            "max": 250
+          }
+        ],
+        "S3": [
+          {
+            "min": 600,
+            "max": 1000
+          },
+          {
+            "min": 150,
+            "max": 200
+          }
+        ],
+        "N": [
+          {
+            "operator": ">",
+            "value": 1000
+          },
+          {
+            "operator": "<",
+            "value": 150
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik",
+          "agak terhambat"
+        ],
+        "S2": [
+          "agak cepat",
+          "sedang"
+        ],
+        "S3": [
+          "terhambat"
+        ],
+        "N": [
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "halus",
+          "agak halus",
+          "sedang"
+        ],
+        "S2": null,
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 6,
+          "max": 7
+        },
+        "S2": [
+          {
+            "min": 5.7,
+            "max": 6
+          },
+          {
+            "min": 7,
+            "max": 7.6
+          }
+        ],
+        "S3": [
+          {
+            "operator": "<",
+            "value": 5.7
+          },
+          {
+            "operator": ">",
+            "value": 7.6
+          }
+        ],
+        "N": null
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Pare",
+    "nama_latin": "Momordica charantia LINN",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 18,
+          "max": 25
+        },
+        "S2": [
+          {
+            "min": 25,
+            "max": 30
+          },
+          {
+            "min": 15,
+            "max": 18
+          }
+        ],
+        "S3": [
+          {
+            "min": 30,
+            "max": 35
+          },
+          {
+            "min": 10,
+            "max": 15
+          }
+        ],
+        "N": [
+          {
+            "operator": ">",
+            "value": 35
+          },
+          {
+            "operator": "<",
+            "value": 10
+          }
+        ]
+      },
+      "ketinggian": null,
+      "curah_hujan": {
+        "nama": "Curah hujan (mm)",
+        "S1": {
+          "min": 1000,
+          "max": 2500
+        },
+        "S2": [
+          {
+            "min": 500,
+            "max": 1000
+          },
+          {
+            "min": 2500,
+            "max": 4000
+          }
+        ],
+        "S3": [
+          {
+            "min": 250,
+            "max": 500
+          },
+          {
+            "min": 4000,
+            "max": 6000
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 250
+          },
+          {
+            "operator": ">",
+            "value": 6000
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik",
+          "sedang"
+        ],
+        "S2": [
+          "agak terhambat"
+        ],
+        "S3": [
+          "terhambat",
+          "agak cepat"
+        ],
+        "N": [
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "halus",
+          "agak halus",
+          "sedang"
+        ],
+        "S2": null,
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5.5,
+          "max": 7.8
+        },
+        "S2": [
+          {
+            "min": 5,
+            "max": 5.5
+          },
+          {
+            "min": 7.8,
+            "max": 8
+          }
+        ],
+        "S3": [
+          {
+            "operator": "<",
+            "value": 5
+          },
+          {
+            "operator": ">",
+            "value": 8
+          }
+        ],
+        "N": null
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Lobak",
+    "nama_latin": "Raphanus sativus LINN",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 16,
+          "max": 22
+        },
+        "S2": [
+          {
+            "min": 22,
+            "max": 28
+          },
+          {
+            "min": 13,
+            "max": 16
+          }
+        ],
+        "S3": [
+          {
+            "min": 28,
+            "max": 35
+          },
+          {
+            "min": 4,
+            "max": 13
+          }
+        ],
+        "N": [
+          {
+            "operator": ">",
+            "value": 35
+          },
+          {
+            "operator": "<",
+            "value": 4
+          }
+        ]
+      },
+      "ketinggian": null,
+      "curah_hujan": {
+        "nama": "Curah hujan (mm) pada masa pertumbuhan",
+        "S1": {
+          "min": 250,
+          "max": 400
+        },
+        "S2": [
+          {
+            "min": 400,
+            "max": 600
+          },
+          {
+            "min": 200,
+            "max": 250
+          }
+        ],
+        "S3": [
+          {
+            "min": 600,
+            "max": 1000
+          },
+          {
+            "min": 150,
+            "max": 200
+          }
+        ],
+        "N": [
+          {
+            "operator": ">",
+            "value": 1000
+          },
+          {
+            "operator": "<",
+            "value": 150
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik",
+          "agak terhambat"
+        ],
+        "S2": [
+          "agak cepat",
+          "sedang"
+        ],
+        "S3": [
+          "terhambat"
+        ],
+        "N": [
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "agak halus",
+          "sedang",
+          "agak kasar"
+        ],
+        "S2": [
+          "halus"
+        ],
+        "S3": [
+          "sangat halus"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 6,
+          "max": 7
+        },
+        "S2": [
+          {
+            "min": 5.7,
+            "max": 6
+          },
+          {
+            "min": 7,
+            "max": 7.6
+          }
+        ],
+        "S3": [
+          {
+            "operator": "<",
+            "value": 5.7
+          },
+          {
+            "operator": ">",
+            "value": 7.6
+          }
+        ],
+        "N": null
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Selada",
+    "nama_latin": "Lactuca sativa",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 16,
+          "max": 22
+        },
+        "S2": [
+          {
+            "min": 22,
+            "max": 28
+          },
+          {
+            "min": 13,
+            "max": 16
+          }
+        ],
+        "S3": [
+          {
+            "min": 28,
+            "max": 35
+          },
+          {
+            "min": 4,
+            "max": 13
+          }
+        ],
+        "N": [
+          {
+            "operator": ">",
+            "value": 35
+          },
+          {
+            "operator": "<",
+            "value": 4
+          }
+        ]
+      },
+      "ketinggian": null,
+      "curah_hujan": {
+        "nama": "Curah hujan (mm) pada masa pertumbuhan",
+        "S1": {
+          "min": 250,
+          "max": 400
+        },
+        "S2": [
+          {
+            "min": 400,
+            "max": 600
+          },
+          {
+            "min": 200,
+            "max": 250
+          }
+        ],
+        "S3": [
+          {
+            "min": 600,
+            "max": 1000
+          },
+          {
+            "min": 150,
+            "max": 200
+          }
+        ],
+        "N": [
+          {
+            "operator": ">",
+            "value": 1000
+          },
+          {
+            "operator": "<",
+            "value": 150
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik",
+          "agak terhambat"
+        ],
+        "S2": [
+          "agak cepat",
+          "sedang"
+        ],
+        "S3": [
+          "terhambat"
+        ],
+        "N": [
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "halus",
+          "agak halus",
+          "sedang"
+        ],
+        "S2": null,
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 6,
+          "max": 7
+        },
+        "S2": [
+          {
+            "min": 5.7,
+            "max": 6
+          },
+          {
+            "min": 7,
+            "max": 7.6
+          }
+        ],
+        "S3": [
+          {
+            "operator": "<",
+            "value": 5.7
+          },
+          {
+            "operator": ">",
+            "value": 7.6
+          }
+        ],
+        "N": null
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Tembakau",
+    "nama_latin": "Nicotiana tabacum",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 15,
+          "max": 30
+        },
+        "S2": [
+          {
+            "min": 10,
+            "max": 15
+          },
+          {
+            "min": 30,
+            "max": 33
+          }
+        ],
+        "S3": [
+          {
+            "min": 7,
+            "max": 10
+          },
+          {
+            "min": 33,
+            "max": 35
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 7
+          },
+          {
+            "operator": ">",
+            "value": 35
+          }
+        ]
+      },
+      "ketinggian": {
+        "nama": "Ketinggian Tempat (m dpl)",
+        "S1": {
+          "operator": "<",
+          "value": 800
+        },
+        "S2": {
+          "min": 800,
+          "max": 1400
+        },
+        "S3": {
+          "min": 1400,
+          "max": 1800
+        },
+        "N": {
+          "operator": ">",
+          "value": 1800
+        }
+      },
+      "curah_hujan": {
+        "nama": "Curah Hujan Tahunan (mm)",
+        "S1": {
+          "min": 500,
+          "max": 750
+        },
+        "S2": [
+          {
+            "min": 400,
+            "max": 500
+          },
+          {
+            "min": 750,
+            "max": 1800
+          }
+        ],
+        "S3": [
+          {
+            "min": 350,
+            "max": 400
+          },
+          {
+            "min": 1800,
+            "max": 3000
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 350
+          },
+          {
+            "operator": ">",
+            "value": 3000
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik"
+        ],
+        "S2": [
+          "sedang"
+        ],
+        "S3": [
+          "agak terhambat"
+        ],
+        "N": [
+          "terhambat",
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "sedang",
+          "agak halus"
+        ],
+        "S2": [
+          "halus"
+        ],
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5,
+          "max": 6.5
+        },
+        "S2": [
+          {
+            "min": 4.8,
+            "max": 5
+          },
+          {
+            "min": 6.5,
+            "max": 7
+          }
+        ],
+        "S3": [
+          {
+            "min": 4.5,
+            "max": 4.8
+          },
+          {
+            "min": 7,
+            "max": 7.5
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 4.5
+          },
+          {
+            "operator": ">",
+            "value": 7.5
+          }
+        ]
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Kakao",
+    "nama_latin": "Theobroma cacao",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 21,
+          "max": 32
+        },
+        "S2": [
+          {
+            "min": 15,
+            "max": 21
+          },
+          {
+            "min": 32,
+            "max": 35
+          }
+        ],
+        "S3": [
+          {
+            "min": 10,
+            "max": 15
+          },
+          {
+            "min": 35,
+            "max": 38
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 10
+          },
+          {
+            "operator": ">",
+            "value": 38
+          }
+        ]
+      },
+      "ketinggian": {
+        "nama": "Ketinggian Tempat (m dpl)",
+        "S1": {
+          "operator": "<",
+          "value": 500
+        },
+        "S2": {
+          "min": 500,
+          "max": 700
+        },
+        "S3": {
+          "min": 700,
+          "max": 900
+        },
+        "N": {
+          "operator": ">",
+          "value": 900
+        }
+      },
+      "curah_hujan": {
+        "nama": "Curah Hujan Tahunan (mm)",
+        "S1": {
+          "min": 1200,
+          "max": 3000
+        },
+        "S2": [
+          {
+            "min": 1000,
+            "max": 1200
+          },
+          {
+            "min": 3000,
+            "max": 5000
+          }
+        ],
+        "S3": [
+          {
+            "min": 900,
+            "max": 1000
+          },
+          {
+            "min": 5000,
+            "max": 7600
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 900
+          },
+          {
+            "operator": ">",
+            "value": 7600
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik"
+        ],
+        "S2": [
+          "sedang"
+        ],
+        "S3": [
+          "agak terhambat"
+        ],
+        "N": [
+          "terhambat",
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "halus",
+          "sedang"
+        ],
+        "S2": [
+          "agak halus"
+        ],
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5,
+          "max": 6.5
+        },
+        "S2": [
+          {
+            "min": 4.5,
+            "max": 5
+          },
+          {
+            "min": 6.5,
+            "max": 7.2
+          }
+        ],
+        "S3": [
+          {
+            "min": 4,
+            "max": 4.5
+          },
+          {
+            "min": 7.2,
+            "max": 8
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 4
+          },
+          {
+            "operator": ">",
+            "value": 8
+          }
+        ]
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Kelapa",
+    "nama_latin": "Cocos nucifera",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 22,
+          "max": 34
+        },
+        "S2": [
+          {
+            "min": 18,
+            "max": 22
+          },
+          {
+            "min": 34,
+            "max": 36
+          }
+        ],
+        "S3": [
+          {
+            "min": 14,
+            "max": 18
+          },
+          {
+            "min": 36,
+            "max": 38
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 14
+          },
+          {
+            "operator": ">",
+            "value": 38
+          }
+        ]
+      },
+      "ketinggian": {
+        "nama": "Ketinggian Tempat (m dpl)",
+        "S1": {
+          "operator": "<",
+          "value": 500
+        },
+        "S2": {
+          "min": 500,
+          "max": 1000
+        },
+        "S3": {
+          "min": 1000,
+          "max": 1500
+        },
+        "N": {
+          "operator": ">",
+          "value": 1500
+        }
+      },
+      "curah_hujan": {
+        "nama": "Curah Hujan Tahunan (mm)",
+        "S1": {
+          "min": 1200,
+          "max": 2400
+        },
+        "S2": [
+          {
+            "min": 900,
+            "max": 1200
+          },
+          {
+            "min": 2400,
+            "max": 3200
+          }
+        ],
+        "S3": [
+          {
+            "min": 650,
+            "max": 900
+          },
+          {
+            "min": 3200,
+            "max": 4000
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 650
+          },
+          {
+            "operator": ">",
+            "value": 4000
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik"
+        ],
+        "S2": [
+          "sedang"
+        ],
+        "S3": [
+          "agak terhambat"
+        ],
+        "N": [
+          "terhambat",
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "sedang",
+          "agak kasar"
+        ],
+        "S2": [
+          "halus"
+        ],
+        "S3": [
+          "kasar"
+        ],
+        "N": [
+          "sangat kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5,
+          "max": 8
+        },
+        "S2": [
+          {
+            "min": 4.6,
+            "max": 5
+          },
+          {
+            "min": 8,
+            "max": 8.4
+          }
+        ],
+        "S3": [
+          {
+            "min": 4.3,
+            "max": 4.6
+          },
+          {
+            "min": 8.4,
+            "max": 8.7
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 4.3
+          },
+          {
+            "operator": ">",
+            "value": 8.7
+          }
+        ]
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Karet",
+    "nama_latin": "Hevea brasiliensis",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 24,
+          "max": 33
+        },
+        "S2": [
+          {
+            "min": 18,
+            "max": 24
+          },
+          {
+            "min": 33,
+            "max": 38
+          }
+        ],
+        "S3": [
+          {
+            "min": 10,
+            "max": 18
+          },
+          {
+            "min": 38,
+            "max": 45
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 10
+          },
+          {
+            "operator": ">",
+            "value": 45
+          }
+        ]
+      },
+      "ketinggian": {
+        "nama": "Ketinggian Tempat (m dpl)",
+        "S1": {
+          "operator": "<",
+          "value": 200
+        },
+        "S2": {
+          "min": 200,
+          "max": 400
+        },
+        "S3": {
+          "min": 400,
+          "max": 500
+        },
+        "N": {
+          "operator": ">",
+          "value": 500
+        }
+      },
+      "curah_hujan": {
+        "nama": "Curah Hujan Tahunan (mm)",
+        "S1": {
+          "min": 2000,
+          "max": 4000
+        },
+        "S2": [
+          {
+            "min": 1500,
+            "max": 2000
+          },
+          {
+            "min": 4000,
+            "max": 5000
+          }
+        ],
+        "S3": [
+          {
+            "min": 1200,
+            "max": 1500
+          },
+          {
+            "min": 5000,
+            "max": 6000
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 1200
+          },
+          {
+            "operator": ">",
+            "value": 6000
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik"
+        ],
+        "S2": [
+          "sedang"
+        ],
+        "S3": [
+          "agak terhambat"
+        ],
+        "N": [
+          "terhambat",
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "sedang",
+          "agak halus"
+        ],
+        "S2": [
+          "halus"
+        ],
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 4.5,
+          "max": 6
+        },
+        "S2": [
+          {
+            "min": 4,
+            "max": 4.5
+          },
+          {
+            "min": 6,
+            "max": 7
+          }
+        ],
+        "S3": [
+          {
+            "min": 3.5,
+            "max": 4
+          },
+          {
+            "min": 7,
+            "max": 8
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 3.5
+          },
+          {
+            "operator": ">",
+            "value": 8
+          }
+        ]
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Cengkeh",
+    "nama_latin": "Syzygium aromaticum",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 24,
+          "max": 34
+        },
+        "S2": [
+          {
+            "min": 22,
+            "max": 24
+          },
+          {
+            "min": 34,
+            "max": 36
+          }
+        ],
+        "S3": [
+          {
+            "min": 20,
+            "max": 22
+          },
+          {
+            "min": 36,
+            "max": 38
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 20
+          },
+          {
+            "operator": ">",
+            "value": 38
+          }
+        ]
+      },
+      "ketinggian": {
+        "nama": "Ketinggian Tempat (m dpl)",
+        "S1": {
+          "operator": "<",
+          "value": 600
+        },
+        "S2": {
+          "min": 600,
+          "max": 800
+        },
+        "S3": {
+          "min": 800,
+          "max": 900
+        },
+        "N": {
+          "operator": ">",
+          "value": 900
+        }
+      },
+      "curah_hujan": {
+        "nama": "Curah Hujan Tahunan (mm)",
+        "S1": {
+          "min": 1500,
+          "max": 3600
+        },
+        "S2": [
+          {
+            "min": 1300,
+            "max": 1500
+          },
+          {
+            "min": 3600,
+            "max": 3800
+          }
+        ],
+        "S3": [
+          {
+            "min": 1200,
+            "max": 1300
+          },
+          {
+            "min": 3800,
+            "max": 4000
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 1200
+          },
+          {
+            "operator": ">",
+            "value": 4000
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik"
+        ],
+        "S2": [
+          "sedang"
+        ],
+        "S3": [
+          "agak terhambat"
+        ],
+        "N": [
+          "terhambat",
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "sedang",
+          "halus"
+        ],
+        "S2": [
+          "agak halus"
+        ],
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5,
+          "max": 6
+        },
+        "S2": [
+          {
+            "min": 4.8,
+            "max": 5
+          },
+          {
+            "min": 6,
+            "max": 6.5
+          }
+        ],
+        "S3": [
+          {
+            "min": 4.5,
+            "max": 4.8
+          },
+          {
+            "min": 6.5,
+            "max": 7
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 4.5
+          },
+          {
+            "operator": ">",
+            "value": 7
+          }
+        ]
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Cabai Merah",
+    "nama_latin": "Capsicum annuum",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 17,
+          "max": 30
+        },
+        "S2": [
+          {
+            "min": 12,
+            "max": 17
+          },
+          {
+            "min": 30,
+            "max": 33
+          }
+        ],
+        "S3": [
+          {
+            "min": 8,
+            "max": 12
+          },
+          {
+            "min": 33,
+            "max": 35
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 8
+          },
+          {
+            "operator": ">",
+            "value": 35
+          }
+        ]
+      },
+      "ketinggian": {
+        "nama": "Ketinggian Tempat (m dpl)",
+        "S1": {
+          "operator": "<",
+          "value": 1400
+        },
+        "S2": {
+          "min": 1400,
+          "max": 2200
+        },
+        "S3": {
+          "min": 2200,
+          "max": 3000
+        },
+        "N": {
+          "operator": ">",
+          "value": 3000
+        }
+      },
+      "curah_hujan": {
+        "nama": "Curah Hujan Tahunan (mm)",
+        "S1": {
+          "min": 600,
+          "max": 1250
+        },
+        "S2": [
+          {
+            "min": 500,
+            "max": 600
+          },
+          {
+            "min": 1250,
+            "max": 1500
+          }
+        ],
+        "S3": [
+          {
+            "min": 400,
+            "max": 500
+          },
+          {
+            "min": 1500,
+            "max": 1700
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 400
+          },
+          {
+            "operator": ">",
+            "value": 1700
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik"
+        ],
+        "S2": [
+          "sedang"
+        ],
+        "S3": [
+          "agak terhambat"
+        ],
+        "N": [
+          "terhambat",
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "sedang",
+          "agak halus"
+        ],
+        "S2": [
+          "halus"
+        ],
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5.5,
+          "max": 6.8
+        },
+        "S2": [
+          {
+            "min": 5,
+            "max": 5.5
+          },
+          {
+            "min": 6.8,
+            "max": 7
+          }
+        ],
+        "S3": [
+          {
+            "min": 4.5,
+            "max": 5
+          },
+          {
+            "min": 7,
+            "max": 7.5
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 4.5
+          },
+          {
+            "operator": ">",
+            "value": 7.5
+          }
+        ]
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Cabai Rawit",
+    "nama_latin": "Capsicum frutescens",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 18,
+          "max": 30
+        },
+        "S2": [
+          {
+            "min": 12,
+            "max": 18
+          },
+          {
+            "min": 30,
+            "max": 35
+          }
+        ],
+        "S3": [
+          {
+            "min": 7,
+            "max": 12
+          },
+          {
+            "min": 35,
+            "max": 40
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 7
+          },
+          {
+            "operator": ">",
+            "value": 40
+          }
+        ]
+      },
+      "ketinggian": {
+        "nama": "Ketinggian Tempat (m dpl)",
+        "S1": {
+          "operator": "<",
+          "value": 1000
+        },
+        "S2": {
+          "min": 1000,
+          "max": 1500
+        },
+        "S3": {
+          "min": 1500,
+          "max": 2000
+        },
+        "N": {
+          "operator": ">",
+          "value": 2000
+        }
+      },
+      "curah_hujan": {
+        "nama": "Curah Hujan Tahunan (mm)",
+        "S1": {
+          "min": 600,
+          "max": 1500
+        },
+        "S2": [
+          {
+            "min": 500,
+            "max": 600
+          },
+          {
+            "min": 1500,
+            "max": 1800
+          }
+        ],
+        "S3": [
+          {
+            "min": 400,
+            "max": 500
+          },
+          {
+            "min": 1800,
+            "max": 2000
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 400
+          },
+          {
+            "operator": ">",
+            "value": 2000
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik"
+        ],
+        "S2": [
+          "sedang"
+        ],
+        "S3": [
+          "agak terhambat"
+        ],
+        "N": [
+          "terhambat",
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "sedang",
+          "agak halus"
+        ],
+        "S2": [
+          "halus"
+        ],
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5.5,
+          "max": 6.8
+        },
+        "S2": [
+          {
+            "min": 4.8,
+            "max": 5.5
+          },
+          {
+            "min": 6.8,
+            "max": 7.5
+          }
+        ],
+        "S3": [
+          {
+            "min": 4.3,
+            "max": 4.8
+          },
+          {
+            "min": 7.5,
+            "max": 8.3
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 4.3
+          },
+          {
+            "operator": ">",
+            "value": 8.3
+          }
+        ]
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Bawang Merah",
+    "nama_latin": "Allium cepa var. aggregatum",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 20,
+          "max": 25
+        },
+        "S2": [
+          {
+            "min": 15,
+            "max": 20
+          },
+          {
+            "min": 25,
+            "max": 28
+          }
+        ],
+        "S3": [
+          {
+            "min": 10,
+            "max": 15
+          },
+          {
+            "min": 28,
+            "max": 30
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 10
+          },
+          {
+            "operator": ">",
+            "value": 30
+          }
+        ]
+      },
+      "ketinggian": {
+        "nama": "Ketinggian Tempat (m dpl)",
+        "S1": {
+          "min": 0,
+          "max": 1000
+        },
+        "S2": {
+          "min": 1000,
+          "max": 1800
+        },
+        "S3": {
+          "min": 1800,
+          "max": 2500
+        },
+        "N": {
+          "operator": ">",
+          "value": 2500
+        }
+      },
+      "curah_hujan": {
+        "nama": "Curah Hujan Tahunan (mm)",
+        "S1": {
+          "min": 450,
+          "max": 600
+        },
+        "S2": [
+          {
+            "min": 350,
+            "max": 450
+          },
+          {
+            "min": 600,
+            "max": 800
+          }
+        ],
+        "S3": [
+          {
+            "min": 300,
+            "max": 350
+          },
+          {
+            "min": 800,
+            "max": 1000
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 300
+          },
+          {
+            "operator": ">",
+            "value": 1000
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik"
+        ],
+        "S2": [
+          "sedang"
+        ],
+        "S3": [
+          "agak terhambat"
+        ],
+        "N": [
+          "terhambat",
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "sedang",
+          "agak halus"
+        ],
+        "S2": [
+          "halus"
+        ],
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 6,
+          "max": 7
+        },
+        "S2": [
+          {
+            "min": 5.7,
+            "max": 6
+          },
+          {
+            "min": 7,
+            "max": 7.3
+          }
+        ],
+        "S3": [
+          {
+            "min": 5.5,
+            "max": 5.7
+          },
+          {
+            "min": 7.3,
+            "max": 7.5
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 5.5
+          },
+          {
+            "operator": ">",
+            "value": 7.5
+          }
+        ]
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Bawang Putih",
+    "nama_latin": "Allium sativum",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 18,
+          "max": 30
+        },
+        "S2": [
+          {
+            "min": 12,
+            "max": 18
+          },
+          {
+            "min": 30,
+            "max": 33
+          }
+        ],
+        "S3": [
+          {
+            "min": 7,
+            "max": 12
+          },
+          {
+            "min": 33,
+            "max": 35
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 7
+          },
+          {
+            "operator": ">",
+            "value": 35
+          }
+        ]
+      },
+      "ketinggian": {
+        "nama": "Ketinggian Tempat (m dpl)",
+        "S1": {
+          "min": 600,
+          "max": 1400
+        },
+        "S2": [
+          {
+            "min": 400,
+            "max": 600
+          },
+          {
+            "min": 1400,
+            "max": 1800
+          }
+        ],
+        "S3": [
+          {
+            "min": 200,
+            "max": 400
+          },
+          {
+            "min": 1800,
+            "max": 2200
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 200
+          },
+          {
+            "operator": ">",
+            "value": 2200
+          }
+        ]
+      },
+      "curah_hujan": {
+        "nama": "Curah Hujan Tahunan (mm)",
+        "S1": {
+          "min": 750,
+          "max": 1600
+        },
+        "S2": [
+          {
+            "min": 600,
+            "max": 750
+          },
+          {
+            "min": 1600,
+            "max": 2200
+          }
+        ],
+        "S3": [
+          {
+            "min": 500,
+            "max": 600
+          },
+          {
+            "min": 2200,
+            "max": 2700
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 500
+          },
+          {
+            "operator": ">",
+            "value": 2700
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik"
+        ],
+        "S2": [
+          "sedang"
+        ],
+        "S3": [
+          "agak terhambat"
+        ],
+        "N": [
+          "terhambat",
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "sedang",
+          "agak halus"
+        ],
+        "S2": [
+          "halus"
+        ],
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 6,
+          "max": 6.6
+        },
+        "S2": [
+          {
+            "min": 5.5,
+            "max": 6
+          },
+          {
+            "min": 6.6,
+            "max": 7.5
+          }
+        ],
+        "S3": [
+          {
+            "min": 5,
+            "max": 5.5
+          },
+          {
+            "min": 7.5,
+            "max": 8.5
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 5
+          },
+          {
+            "operator": ">",
+            "value": 8.5
+          }
+        ]
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Tomat",
+    "nama_latin": "Solanum lycopersicum",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 20,
+          "max": 27
+        },
+        "S2": [
+          {
+            "min": 14,
+            "max": 20
+          },
+          {
+            "min": 27,
+            "max": 31
+          }
+        ],
+        "S3": [
+          {
+            "min": 7,
+            "max": 14
+          },
+          {
+            "min": 31,
+            "max": 35
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 7
+          },
+          {
+            "operator": ">",
+            "value": 35
+          }
+        ]
+      },
+      "ketinggian": {
+        "nama": "Ketinggian Tempat (m dpl)",
+        "S1": {
+          "min": 500,
+          "max": 1400
+        },
+        "S2": [
+          {
+            "min": 200,
+            "max": 500
+          },
+          {
+            "min": 1400,
+            "max": 1800
+          }
+        ],
+        "S3": [
+          {
+            "min": 0,
+            "max": 200
+          },
+          {
+            "min": 1800,
+            "max": 2400
+          }
+        ],
+        "N": {
+          "operator": ">",
+          "value": 2400
+        }
+      },
+      "curah_hujan": {
+        "nama": "Curah Hujan Tahunan (mm)",
+        "S1": {
+          "min": 600,
+          "max": 1300
+        },
+        "S2": [
+          {
+            "min": 500,
+            "max": 600
+          },
+          {
+            "min": 1300,
+            "max": 1600
+          }
+        ],
+        "S3": [
+          {
+            "min": 400,
+            "max": 500
+          },
+          {
+            "min": 1600,
+            "max": 1800
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 400
+          },
+          {
+            "operator": ">",
+            "value": 1800
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik"
+        ],
+        "S2": [
+          "sedang"
+        ],
+        "S3": [
+          "agak terhambat"
+        ],
+        "N": [
+          "terhambat",
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "sedang",
+          "agak halus"
+        ],
+        "S2": [
+          "halus"
+        ],
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5.5,
+          "max": 6.8
+        },
+        "S2": [
+          {
+            "min": 5.2,
+            "max": 5.5
+          },
+          {
+            "min": 6.8,
+            "max": 7.2
+          }
+        ],
+        "S3": [
+          {
+            "min": 5,
+            "max": 5.2
+          },
+          {
+            "min": 7.2,
+            "max": 7.5
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 5
+          },
+          {
+            "operator": ">",
+            "value": 7.5
+          }
+        ]
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Kentang",
+    "nama_latin": "Solanum tuberosum",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 15,
+          "max": 25
+        },
+        "S2": [
+          {
+            "min": 10,
+            "max": 15
+          },
+          {
+            "min": 25,
+            "max": 28
+          }
+        ],
+        "S3": [
+          {
+            "min": 7,
+            "max": 10
+          },
+          {
+            "min": 28,
+            "max": 30
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 7
+          },
+          {
+            "operator": ">",
+            "value": 30
+          }
+        ]
+      },
+      "ketinggian": {
+        "nama": "Ketinggian Tempat (m dpl)",
+        "S1": {
+          "min": 1000,
+          "max": 2000
+        },
+        "S2": [
+          {
+            "min": 600,
+            "max": 1000
+          },
+          {
+            "min": 2000,
+            "max": 2400
+          }
+        ],
+        "S3": [
+          {
+            "min": 300,
+            "max": 600
+          },
+          {
+            "min": 2400,
+            "max": 2800
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 300
+          },
+          {
+            "operator": ">",
+            "value": 2800
+          }
+        ]
+      },
+      "curah_hujan": {
+        "nama": "Curah Hujan Tahunan (mm)",
+        "S1": {
+          "min": 500,
+          "max": 800
+        },
+        "S2": [
+          {
+            "min": 350,
+            "max": 500
+          },
+          {
+            "min": 800,
+            "max": 1500
+          }
+        ],
+        "S3": [
+          {
+            "min": 250,
+            "max": 350
+          },
+          {
+            "min": 1500,
+            "max": 2000
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 250
+          },
+          {
+            "operator": ">",
+            "value": 2000
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik"
+        ],
+        "S2": [
+          "sedang"
+        ],
+        "S3": [
+          "agak terhambat"
+        ],
+        "N": [
+          "terhambat",
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "sedang",
+          "agak halus"
+        ],
+        "S2": [
+          "halus"
+        ],
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5,
+          "max": 6.2
+        },
+        "S2": [
+          {
+            "min": 4.5,
+            "max": 5
+          },
+          {
+            "min": 6.2,
+            "max": 7.5
+          }
+        ],
+        "S3": [
+          {
+            "min": 4.2,
+            "max": 4.5
+          },
+          {
+            "min": 7.5,
+            "max": 8.5
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 4.2
+          },
+          {
+            "operator": ">",
+            "value": 8.5
+          }
+        ]
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Wortel",
+    "nama_latin": "Daucus carota",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 15,
+          "max": 24
+        },
+        "S2": [
+          {
+            "min": 8,
+            "max": 15
+          },
+          {
+            "min": 24,
+            "max": 27
+          }
+        ],
+        "S3": [
+          {
+            "min": 3,
+            "max": 8
+          },
+          {
+            "min": 27,
+            "max": 30
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 3
+          },
+          {
+            "operator": ">",
+            "value": 30
+          }
+        ]
+      },
+      "ketinggian": {
+        "nama": "Ketinggian Tempat (m dpl)",
+        "S1": {
+          "min": 1000,
+          "max": 1800
+        },
+        "S2": [
+          {
+            "min": 600,
+            "max": 1000
+          },
+          {
+            "min": 1800,
+            "max": 2200
+          }
+        ],
+        "S3": [
+          {
+            "min": 300,
+            "max": 600
+          },
+          {
+            "min": 2200,
+            "max": 2600
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 300
+          },
+          {
+            "operator": ">",
+            "value": 2600
+          }
+        ]
+      },
+      "curah_hujan": {
+        "nama": "Curah Hujan Tahunan (mm)",
+        "S1": {
+          "min": 600,
+          "max": 1200
+        },
+        "S2": [
+          {
+            "min": 500,
+            "max": 600
+          },
+          {
+            "min": 1200,
+            "max": 2500
+          }
+        ],
+        "S3": [
+          {
+            "min": 400,
+            "max": 500
+          },
+          {
+            "min": 2500,
+            "max": 4000
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 400
+          },
+          {
+            "operator": ">",
+            "value": 4000
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik"
+        ],
+        "S2": [
+          "sedang"
+        ],
+        "S3": [
+          "agak terhambat"
+        ],
+        "N": [
+          "terhambat",
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "sedang",
+          "agak halus"
+        ],
+        "S2": [
+          "halus"
+        ],
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 5.8,
+          "max": 6.8
+        },
+        "S2": [
+          {
+            "min": 5,
+            "max": 5.8
+          },
+          {
+            "min": 6.8,
+            "max": 7.8
+          }
+        ],
+        "S3": [
+          {
+            "min": 4.2,
+            "max": 5
+          },
+          {
+            "min": 7.8,
+            "max": 8.7
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 4.2
+          },
+          {
+            "operator": ">",
+            "value": 8.7
+          }
+        ]
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Semangka",
+    "nama_latin": "Citrullus lanatus",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 20,
+          "max": 35
+        },
+        "S2": [
+          {
+            "min": 17,
+            "max": 20
+          },
+          {
+            "min": 35,
+            "max": 38
+          }
+        ],
+        "S3": [
+          {
+            "min": 15,
+            "max": 17
+          },
+          {
+            "min": 38,
+            "max": 40
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 15
+          },
+          {
+            "operator": ">",
+            "value": 40
+          }
+        ]
+      },
+      "ketinggian": {
+        "nama": "Ketinggian Tempat (m dpl)",
+        "S1": {
+          "operator": "<",
+          "value": 400
+        },
+        "S2": {
+          "min": 400,
+          "max": 700
+        },
+        "S3": {
+          "min": 700,
+          "max": 1000
+        },
+        "N": {
+          "operator": ">",
+          "value": 1000
+        }
+      },
+      "curah_hujan": {
+        "nama": "Curah Hujan Tahunan (mm)",
+        "S1": {
+          "min": 500,
+          "max": 700
+        },
+        "S2": [
+          {
+            "min": 450,
+            "max": 500
+          },
+          {
+            "min": 700,
+            "max": 1200
+          }
+        ],
+        "S3": [
+          {
+            "min": 400,
+            "max": 450
+          },
+          {
+            "min": 1200,
+            "max": 1800
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 400
+          },
+          {
+            "operator": ">",
+            "value": 1800
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik"
+        ],
+        "S2": [
+          "sedang"
+        ],
+        "S3": [
+          "agak terhambat"
+        ],
+        "N": [
+          "terhambat",
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "sedang",
+          "agak kasar"
+        ],
+        "S2": [
+          "halus"
+        ],
+        "S3": [
+          "kasar"
+        ],
+        "N": [
+          "sangat kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 6,
+          "max": 7
+        },
+        "S2": [
+          {
+            "min": 5.7,
+            "max": 6
+          },
+          {
+            "min": 7,
+            "max": 7.3
+          }
+        ],
+        "S3": [
+          {
+            "min": 5.5,
+            "max": 5.7
+          },
+          {
+            "min": 7.3,
+            "max": 7.5
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 5.5
+          },
+          {
+            "operator": ">",
+            "value": 7.5
+          }
+        ]
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  },
+  {
+    "komoditas": "Melon",
+    "nama_latin": "Cucumis melo",
+    "kriteria_tumbuh": {
+      "temperatur": {
+        "nama": "Temperatur Rerata (°C)",
+        "S1": {
+          "min": 18,
+          "max": 30
+        },
+        "S2": [
+          {
+            "min": 12,
+            "max": 18
+          },
+          {
+            "min": 30,
+            "max": 33
+          }
+        ],
+        "S3": [
+          {
+            "min": 9,
+            "max": 12
+          },
+          {
+            "min": 33,
+            "max": 35
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 9
+          },
+          {
+            "operator": ">",
+            "value": 35
+          }
+        ]
+      },
+      "ketinggian": {
+        "nama": "Ketinggian Tempat (m dpl)",
+        "S1": {
+          "operator": "<",
+          "value": 500
+        },
+        "S2": {
+          "min": 500,
+          "max": 800
+        },
+        "S3": {
+          "min": 800,
+          "max": 1000
+        },
+        "N": {
+          "operator": ">",
+          "value": 1000
+        }
+      },
+      "curah_hujan": {
+        "nama": "Curah Hujan Tahunan (mm)",
+        "S1": {
+          "min": 1000,
+          "max": 1300
+        },
+        "S2": [
+          {
+            "min": 950,
+            "max": 1000
+          },
+          {
+            "min": 1300,
+            "max": 1800
+          }
+        ],
+        "S3": [
+          {
+            "min": 900,
+            "max": 950
+          },
+          {
+            "min": 1800,
+            "max": 2500
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 900
+          },
+          {
+            "operator": ">",
+            "value": 2500
+          }
+        ]
+      },
+      "drainase": {
+        "nama": "Drainase Lahan",
+        "S1": [
+          "baik"
+        ],
+        "S2": [
+          "sedang"
+        ],
+        "S3": [
+          "agak terhambat"
+        ],
+        "N": [
+          "terhambat",
+          "sangat terhambat",
+          "cepat"
+        ]
+      },
+      "tekstur_tanah": {
+        "nama": "Tekstur Media Perakaran",
+        "S1": [
+          "sedang",
+          "agak halus"
+        ],
+        "S2": [
+          "halus"
+        ],
+        "S3": [
+          "agak kasar"
+        ],
+        "N": [
+          "kasar"
+        ]
+      },
+      "ph_tanah": {
+        "nama": "Tingkat Keasaman pH H2O",
+        "S1": {
+          "min": 6,
+          "max": 7.5
+        },
+        "S2": [
+          {
+            "min": 5.5,
+            "max": 6
+          },
+          {
+            "min": 7.5,
+            "max": 8
+          }
+        ],
+        "S3": [
+          {
+            "min": 5,
+            "max": 5.5
+          },
+          {
+            "min": 8,
+            "max": 8.7
+          }
+        ],
+        "N": [
+          {
+            "operator": "<",
+            "value": 5
+          },
+          {
+            "operator": ">",
+            "value": 8.7
+          }
+        ]
+      },
+      "lereng": {
+        "nama": "Kemiringan Lereng (%)",
+        "S1": {
+          "operator": "<",
+          "value": 8
+        },
+        "S2": {
+          "min": 8,
+          "max": 16
+        },
+        "S3": {
+          "min": 16,
+          "max": 30
+        },
+        "N": {
+          "operator": ">",
+          "value": 30
+        }
+      }
+    }
+  }
+]
